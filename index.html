@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">ZOEYA Beauty Lounge — Where beauty becomes an art</title>
+  <meta name="description" data-i18n="meta.desc" data-i18n-attr="content"
+        content="A women-owned luxury beauty destination in New Cairo & Maadi." />
+  <meta name="theme-color" content="#0B0B0C" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- skip link -->
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="brand" aria-label="ZOEYA Beauty Lounge — home">
+        <span class="brand__name">ZOEYA</span>
+        <span class="brand__sub">Beauty Lounge</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="#space" data-i18n="nav.space">The Space</a>
+        <a href="#branches" data-i18n="nav.branches">Branches</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" type="button"
+                data-i18n="nav.lang" data-i18n-attr-aria-label="nav.langLabel"
+                aria-label="Switch to Arabic">ع</button>
+        <a href="#booking" class="btn btn--ghost-gold nav__book" data-i18n="nav.book">Book Now</a>
+        <button class="nav__burger" id="navBurger" type="button"
+                aria-label="Open menu" aria-expanded="false" aria-controls="drawer"
+                data-i18n-attr-aria-label="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Mobile menu">
+    <button class="drawer__close" id="drawerClose" type="button"
+            aria-label="Close menu" data-i18n-attr-aria-label="nav.close">&times;</button>
+    <nav class="drawer__links" aria-label="Mobile primary">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#space" data-i18n="nav.space">The Space</a>
+      <a href="#branches" data-i18n="nav.branches">Branches</a>
+    </nav>
+    <a href="#booking" class="btn btn--gold drawer__book" data-i18n="nav.book">Book Now</a>
+  </aside>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img src="images/hero.png" alt="" data-i18n-attr-alt="hero.alt"
+             fetchpriority="high" decoding="async" />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="eyebrow eyebrow--center" data-i18n="hero.eyebrow">New Cairo · Maadi</p>
+        <h1 class="hero__title" data-i18n="hero.title">ZOEYA Beauty Lounge</h1>
+        <p class="hero__tagline" data-i18n="hero.tagline">Where beauty becomes an art.</p>
+        <div class="hero__cta">
+          <a href="#booking" class="btn btn--gold" data-i18n="hero.book">Book Appointment</a>
+          <a href="#services" class="btn btn--outline" data-i18n="hero.explore">Explore Services</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span data-i18n="hero.scroll">Scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">Our Story</p>
+          <h2 class="section-title" data-i18n="about.title">A house of quiet luxury</h2>
+          <p class="lead" data-i18n="about.lead">A women-owned beauty destination.</p>
+          <p data-i18n="about.body">Hair, color, nails and bridal under one roof.</p>
+          <p class="about__colorbar" data-i18n="about.colorbar">ZOEYA Color Bar.</p>
+          <dl class="stats">
+            <div class="stat">
+              <dt class="stat__num" data-i18n="about.stat1Num">130K+</dt>
+              <dd class="stat__label" data-i18n="about.stat1Label">Community</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__num" data-i18n="about.stat2Num">4.5★</dt>
+              <dd class="stat__label" data-i18n="about.stat2Label">Average rating</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__num" data-i18n="about.stat3Num">770+</dt>
+              <dd class="stat__label" data-i18n="about.stat3Label">Reviews</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="about__media reveal">
+          <img src="images/stylingfloor.png" alt="" data-i18n-attr-alt="about.imgAlt"
+               loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--center" data-i18n="services.eyebrow">What We Do</p>
+          <h2 class="section-title section-title--center" data-i18n="services.title">Signature Services</h2>
+          <p class="section-intro" data-i18n="services.intro">A curated menu of craft.</p>
+        </header>
+
+        <div class="services__grid">
+          <!-- Nails -->
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="images/nails2.png" alt="" data-i18n-attr-alt="services.nails.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="services.nails.title">Nails</h3>
+              <p class="card__desc" data-i18n="services.nails.desc">Manicures & nail art.</p>
+              <p class="chips" data-i18n="services.nails.chips">Gel · Acrylic · French</p>
+              <a href="#booking" class="card__cta" data-i18n="services.enquire">Enquire to book</a>
+            </div>
+          </article>
+
+          <!-- Styling -->
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="images/hairbestpic.png" alt="" data-i18n-attr-alt="services.styling.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="services.styling.title">Hair Styling</h3>
+              <p class="card__desc" data-i18n="services.styling.desc">Blowouts & occasion styling.</p>
+              <p class="chips" data-i18n="services.styling.chips">Blowouts · Curls</p>
+              <a href="#booking" class="card__cta" data-i18n="services.enquire">Enquire to book</a>
+            </div>
+          </article>
+
+          <!-- Color -->
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="images/hair2.png" alt="" data-i18n-attr-alt="services.color.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="services.color.title">Hair Color</h3>
+              <p class="card__desc" data-i18n="services.color.desc">Dimensional colour.</p>
+              <p class="chips" data-i18n="services.color.chips">Balayage · Highlights · Ombré</p>
+              <a href="#booking" class="card__cta" data-i18n="services.enquire">Enquire to book</a>
+            </div>
+          </article>
+
+          <!-- Extensions -->
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="images/hair4.png" alt="" data-i18n-attr-alt="services.extensions.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="services.extensions.title">Hair Extensions</h3>
+              <p class="card__desc" data-i18n="services.extensions.desc">Length & volume.</p>
+              <p class="chips" data-i18n="services.extensions.chips">Length · Volume</p>
+              <a href="#booking" class="card__cta" data-i18n="services.enquire">Enquire to book</a>
+            </div>
+          </article>
+
+          <!-- Bridal -->
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="images/hair3.png" alt="" data-i18n-attr-alt="services.bridal.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="services.bridal.title">Bridal</h3>
+              <p class="card__desc" data-i18n="services.bridal.desc">Bridal hair & makeup.</p>
+              <p class="chips" data-i18n="services.bridal.chips">Bridal hair · Makeup</p>
+              <a href="#booking" class="card__cta" data-i18n="services.enquire">Enquire to book</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--center" data-i18n="gallery.eyebrow">Portfolio</p>
+          <h2 class="section-title section-title--center" data-i18n="gallery.title">Our Signature Work</h2>
+          <p class="section-intro" data-i18n="gallery.intro">A glimpse of recent work.</p>
+        </header>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <!-- items injected/enhanced by JS for lightbox; markup is the source of truth -->
+          <button class="gphoto reveal" data-full="images/hairbestpic.png" data-alt-key="gallery.alt.hairbest">
+            <img src="images/hairbestpic.png" alt="" data-i18n-attr-alt="gallery.alt.hairbest" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/nails1.png" data-alt-key="gallery.alt.nails1">
+            <img src="images/nails1.png" alt="" data-i18n-attr-alt="gallery.alt.nails1" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/hair1.png" data-alt-key="gallery.alt.hair1">
+            <img src="images/hair1.png" alt="" data-i18n-attr-alt="gallery.alt.hair1" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/nails2.png" data-alt-key="gallery.alt.nails2">
+            <img src="images/nails2.png" alt="" data-i18n-attr-alt="gallery.alt.nails2" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/hair5.png" data-alt-key="gallery.alt.hair5">
+            <img src="images/hair5.png" alt="" data-i18n-attr-alt="gallery.alt.hair5" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/nails3.png" data-alt-key="gallery.alt.nails3">
+            <img src="images/nails3.png" alt="" data-i18n-attr-alt="gallery.alt.nails3" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/hair4.png" data-alt-key="gallery.alt.hair4">
+            <img src="images/hair4.png" alt="" data-i18n-attr-alt="gallery.alt.hair4" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/nails4.png" data-alt-key="gallery.alt.nails4">
+            <img src="images/nails4.png" alt="" data-i18n-attr-alt="gallery.alt.nails4" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/hair3.png" data-alt-key="gallery.alt.hair3">
+            <img src="images/hair3.png" alt="" data-i18n-attr-alt="gallery.alt.hair3" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/nails5.png" data-alt-key="gallery.alt.nails5">
+            <img src="images/nails5.png" alt="" data-i18n-attr-alt="gallery.alt.nails5" loading="lazy" decoding="async" />
+          </button>
+          <button class="gphoto reveal" data-full="images/hair6.png" data-alt-key="gallery.alt.hair6">
+            <img src="images/hair6.png" alt="" data-i18n-attr-alt="gallery.alt.hair6" loading="lazy" decoding="async" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- ============ THE SPACE ============ -->
+    <section class="section space" id="space">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--center" data-i18n="space.eyebrow">The Space</p>
+          <h2 class="section-title section-title--center" data-i18n="space.title">Designed to be felt</h2>
+          <p class="section-intro" data-i18n="space.intro">Marble, gold, emerald velvet.</p>
+        </header>
+
+        <div class="space__grid">
+          <figure class="space__item space__item--wide reveal">
+            <div class="space__media">
+              <img src="images/colorbar.png" alt="" data-i18n-attr-alt="space.colorbar.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="space__cap">
+              <h3 class="space__title" data-i18n="space.colorbar.title">The Color Bar</h3>
+              <p data-i18n="space.colorbar.caption">L'Oréal Color Bar.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="space__item reveal">
+            <div class="space__media">
+              <img src="images/hero.png" alt="" data-i18n-attr-alt="space.styling.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="space__cap">
+              <h3 class="space__title" data-i18n="space.styling.title">The Styling Floor</h3>
+              <p data-i18n="space.styling.caption">Sculpted mirrors.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="space__item reveal">
+            <div class="space__media">
+              <img src="images/nailstudio.png" alt="" data-i18n-attr-alt="space.nails.alt"
+                   loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="space__cap">
+              <h3 class="space__title" data-i18n="space.nails.title">The Nail Wall</h3>
+              <p data-i18n="space.nails.caption">Colour as architecture.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline" />
+
+    <!-- ============ BRANCHES ============ -->
+    <section class="section branches" id="branches">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--center" data-i18n="branches.eyebrow">Find Us</p>
+          <h2 class="section-title section-title--center" data-i18n="branches.title">Two Lounges</h2>
+          <p class="section-intro" data-i18n="branches.intro">Open daily.</p>
+        </header>
+
+        <div class="branches__grid">
+          <!-- New Cairo -->
+          <article class="branch reveal">
+            <h3 class="branch__name" data-i18n="branches.newcairo.name">New Cairo</h3>
+            <p class="branch__address" data-i18n="branches.newcairo.address">Building 348…</p>
+            <p class="branch__hours">
+              <span class="branch__hours-label" data-i18n="branches.hoursLabel">Hours</span>
+              <span data-i18n="branches.hours">Daily · 11:00 AM – 9:00 PM</span>
+            </p>
+            <div class="branch__actions">
+              <a href="tel:+201150520558" class="btn btn--outline btn--sm">
+                <span data-i18n="branches.call">Call</span>
+                <span dir="ltr" class="branch__phone" data-i18n="branches.newcairo.phoneLabel">0115 052 0558</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=ZOEYA+Beauty+Lounge+Building+348+North+90+Fifth+Settlement+New+Cairo"
+                 target="_blank" rel="noopener" class="btn btn--gold btn--sm" data-i18n="branches.directions">Get Directions</a>
+            </div>
+          </article>
+
+          <!-- Maadi -->
+          <article class="branch reveal">
+            <h3 class="branch__name" data-i18n="branches.maadi.name">Maadi</h3>
+            <p class="branch__address" data-i18n="branches.maadi.address">Hub50 Mall, Maadi.</p>
+            <p class="branch__hours">
+              <span class="branch__hours-label" data-i18n="branches.hoursLabel">Hours</span>
+              <span data-i18n="branches.hours">Daily · 11:00 AM – 9:00 PM</span>
+            </p>
+            <div class="branch__actions">
+              <a href="tel:+201155018818" class="btn btn--outline btn--sm">
+                <span data-i18n="branches.call">Call</span>
+                <span dir="ltr" class="branch__phone" data-i18n="branches.maadi.phoneLabel">0115 501 8818</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=ZOEYA+Beauty+Lounge+Hub50+Mall+Maadi+Cairo"
+                 target="_blank" rel="noopener" class="btn btn--gold btn--sm" data-i18n="branches.directions">Get Directions</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING BAND ============ -->
+    <section class="booking" id="booking">
+      <div class="container booking__inner reveal">
+        <p class="eyebrow eyebrow--center eyebrow--gold" data-i18n="booking.eyebrow">Reservations</p>
+        <h2 class="booking__title" data-i18n="booking.title">Reserve your moment.</h2>
+        <p class="booking__sub" data-i18n="booking.sub">By appointment.</p>
+        <div class="booking__cta">
+          <a href="https://wa.me/201150520558?text=Hello%20ZOEYA%2C%20I%27d%20like%20to%20book%20an%20appointment."
+             target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12.04 2A9.9 9.9 0 0 0 2.13 11.9c0 1.75.46 3.46 1.34 4.97L2 22l5.27-1.38a9.86 9.86 0 0 0 4.76 1.22h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm5.8 14.06c-.25.69-1.45 1.32-2 1.4-.51.08-1.16.11-1.87-.12-.43-.13-.98-.31-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39.002.56.01.18.008.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.53-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.71.81 2 .96.3.15.5.22.57.35.07.13.07.74-.18 1.43Z"/></svg>
+            <span data-i18n="booking.whatsapp">Book on WhatsApp</span>
+          </a>
+          <a href="tel:+201150520558" class="btn btn--outline-light btn--lg">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.4 21 3 13.6 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.12.35.03.75-.24 1.02L6.6 10.8Z"/></svg>
+            <span data-i18n="booking.call">Call New Cairo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="brand brand--footer" aria-label="ZOEYA Beauty Lounge — home">
+          <span class="brand__name">ZOEYA</span>
+          <span class="brand__sub">Beauty Lounge</span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">Where beauty becomes an art.</p>
+        <p class="footer__payments" data-i18n="footer.payments">Cards & mobile payments accepted.</p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title" data-i18n="footer.branchesTitle">Our Lounges</h3>
+        <p class="footer__line">
+          <strong data-i18n="branches.newcairo.name">New Cairo</strong><br />
+          <a href="tel:+201150520558" dir="ltr" data-i18n="branches.newcairo.phoneLabel">0115 052 0558</a>
+        </p>
+        <p class="footer__line">
+          <strong data-i18n="branches.maadi.name">Maadi</strong><br />
+          <a href="tel:+201155018818" dir="ltr" data-i18n="branches.maadi.phoneLabel">0115 501 8818</a>
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title" data-i18n="footer.hoursTitle">Hours</h3>
+        <p class="footer__line" data-i18n="branches.hours">Daily · 11:00 AM – 9:00 PM</p>
+        <h3 class="footer__title footer__title--spaced" data-i18n="footer.followTitle">Follow</h3>
+        <div class="footer__social">
+          <a href="https://instagram.com/zoeyabeauty" target="_blank" rel="noopener"
+             aria-label="Instagram" data-i18n-attr-aria-label="footer.instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2Zm0 1.8c-3.15 0-3.5.01-4.74.07-.9.04-1.38.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.33-.28.81-.32 1.71C3.42 8.9 3.4 9.25 3.4 12s.01 3.1.07 4.34c.04.9.19 1.38.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.33.13.81.28 1.71.32 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c.9-.04 1.38-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.33.28-.81.32-1.71.06-1.24.07-1.59.07-4.34s-.01-3.1-.07-4.34c-.04-.9-.19-1.38-.32-1.71a2.86 2.86 0 0 0-.69-1.06 2.86 2.86 0 0 0-1.06-.69c-.33-.13-.81-.28-1.71-.32C15.5 4.01 15.15 4 12 4Zm0 3.06A4.94 4.94 0 1 1 12 16.94 4.94 4.94 0 0 1 12 7.06Zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28Zm5.14-.93a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+          </a>
+          <a href="https://facebook.com/zoeyabeauty" target="_blank" rel="noopener"
+             aria-label="Facebook" data-i18n-attr-aria-label="footer.facebook">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+          </a>
+          <a href="https://tiktok.com/@zoeyabeauty" target="_blank" rel="noopener"
+             aria-label="TikTok" data-i18n-attr-aria-label="footer.tiktok">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-2.9v11.4a2.34 2.34 0 1 1-2.34-2.34c.24 0 .47.04.69.1V9.2a5.24 5.24 0 1 0 4.55 5.2V8.66a7.16 7.16 0 0 0 4.06 1.26V7.02a4.28 4.28 0 0 1-3-1.2Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> <span data-i18n="footer.rights">ZOEYA Beauty Lounge. All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="Close" data-i18n-attr-aria-label="gallery.close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Previous" data-i18n-attr-aria-label="gallery.prev">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" src="" alt="" />
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Next" data-i18n-attr-aria-label="gallery.next">&#8250;</button>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
